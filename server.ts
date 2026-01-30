@@ -1,11 +1,11 @@
-#!/usr/bin/env ts-node
-import { Server } from "./sdk/src/server/index.js";
-import { StdioServerTransport } from "./sdk/src/server/stdio.js";
+#!/usr/bin/env node
+import { Server } from "@modelcontextprotocol/sdk/server/index.js";
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
   InitializeRequestSchema,
-} from "./sdk/src/types.js";
+} from "@modelcontextprotocol/sdk/types.js";
 import axios from "axios";
 import dotenv from "dotenv";
 import { z } from "zod";
